@@ -1,0 +1,24 @@
+{
+  "_example_notice": "ILLUSTRATIVE SURGICAL EDIT OPERATIONS — switches style preset to Nature and refines labels without touching raw CSV data.",
+  "operations": [
+    {
+      "op": "set_style_preset",
+      "preset": "nature"
+    },
+    {
+      "op": "set_field",
+      "path": "figsize_in",
+      "value": [7.2, 4.1]
+    },
+    {
+      "op": "set_field",
+      "path": "output_stem",
+      "value": "example_gene_expression_nature"
+    },
+    {
+      "op": "replace_text",
+      "old": "Oxidative Stress Response Gene Expression (Illustrative Example)",
+      "new": "Oxidative Stress Induces TP53 Pathway Genes (Nature Style)"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "case_id": "<exact case_id from /input/case.json>",
+  "status": "completed | partial | blocked",
+  "summary": "<concise factual summary of figure generated or edited>",
+  "editable_sources": [
+    {
+      "path": "/app/output/figure.svg",
+      "format": "svg",
+      "layered": true,
+      "text_editable": true,
+      "description": "Layered editable SVG source file with preserved <text> elements and semantic <g> layers"
+    }
+  ],
+  "exported_artifacts": [
+    {
+      "path": "/app/output/figure.pdf",
+      "format": "pdf",
+      "vector": true,
+      "fonts_embedded": true,
+      "color_space": "RGB"
+    },
+    {
+      "path": "/app/output/figure.png",
+      "format": "png",
+      "dpi": 300,
+      "width_px": 0,
+      "height_px": 0,
+      "color_mode": "RGB"
+    }
+  ],
+  "source_provenance": {
+    "input_files": [
+      {
+        "path": "/input/<filename>",
+        "sha256": "<sha256>",
+        "role": "primary_data | primary_paper | source_figure | task_spec"
+      }
+    ],
+    "provenance_map_path": "/app/output/provenance_map.json",
+    "reproduction_script_path": "/app/output/reproduce_figure.py",
+    "spec_path": "/app/output/figure_spec.json"
+  },
+  "six_checkpoints": {
+    "scientific_entities": {"status": "pass | warn | fail", "evidence": ""},
+    "spatial_relations": {"status": "pass | warn | fail", "evidence": ""},
+    "data_encoding": {"status": "pass | warn | fail", "evidence": ""},
+    "legend_and_annotations": {"status": "pass | warn | fail", "evidence": ""},
+    "editable_source": {"status": "pass | warn | fail", "evidence": ""},
+    "export_format": {"status": "pass | warn | fail", "evidence": ""}
+  },
+  "audit_summary": {
+    "audit_report_path": "/app/output/audit_report.json",
+    "overall_pass": true,
+    "error_count": 0,
+    "warning_count": 0
+  },
+  "change_records": [
+    {
+      "step": 1,
+      "action": "initial_build | surgical_edit | audit_fix",
+      "target": "<artifact path>",
+      "details": "<what changed and why>",
+      "raw_data_modified": false
+    }
+  ],
+  "uncertainty_and_limits": [
+    "<explicit list of any missing fields, OCR/PDF ambiguities, font fallbacks, or unverified aspects>"
+  ]
+}

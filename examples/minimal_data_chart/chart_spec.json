@@ -1,0 +1,34 @@
+{
+  "_example_notice": "ILLUSTRATIVE SYNTHETIC EXAMPLE ONLY — NOT A FORMAL BENCHMARK CASE.",
+  "output_stem": "example_gene_expression",
+  "style_preset": "okabe_ito_default",
+  "figsize_in": [6.4, 4.2],
+  "dpi": 300,
+  "suptitle": "Oxidative Stress Response Gene Expression (Illustrative Example)",
+  "error_bar_definition": "Error bars: mean ± SD",
+  "sample_size_note": "n = 3 biological replicates per condition",
+  "source_caption": "Source: sample_expression.csv (synthetic example)",
+  "scientific_entities": ["TP53", "CDKN1A", "BAX"],
+  "required_text_tokens": ["Relative Expression", "Control", "H2O2_100uM", "SD"],
+  "panels": [
+    {
+      "panel_label": "A",
+      "type": "grouped_bar",
+      "data": {
+        "file": "sample_expression.csv"
+      },
+      "x_col": "gene",
+      "y_col": "relative_expression",
+      "group_col": "condition",
+      "x_order": ["TP53", "CDKN1A", "BAX"],
+      "group_order": ["Control", "H2O2_100uM"],
+      "aggregation": "mean_sd",
+      "show_points": true,
+      "show_values": false,
+      "xlabel": "Target Gene",
+      "ylabel": "Relative Expression (2^-ΔΔCt, fold)",
+      "error_bar_definition": "Mean ± SD (n = 3)",
+      "legend_loc": "upper right"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "_example_notice": "ILLUSTRATIVE SYNTHETIC EXAMPLE ONLY — NOT A FORMAL BENCHMARK CASE.",
+  "output_stem": "example_stress_pathway",
+  "width": 980,
+  "height": 540,
+  "dpi": 300,
+  "title": "Oxidative Stress Signaling Pathway (Illustrative Example)",
+  "subtitle": "Source-bound layered editable SVG schematic demonstration",
+  "source_caption": "Illustrative synthetic example only; real runs bind every element to primary PDF/paper citations.",
+  "scientific_entities": ["H2O2", "ATM", "TP53", "MDM2", "CDKN1A"],
+  "compartments": [
+    {"id": "extracellular", "label": "Extracellular Space", "x": 24, "y": 72, "w": 200, "h": 380, "source_ref": "illustrative_example"},
+    {"id": "cytosol", "label": "Cytosol", "x": 244, "y": 72, "w": 310, "h": 380, "source_ref": "illustrative_example"},
+    {"id": "nucleus", "label": "Nucleus", "x": 574, "y": 72, "w": 382, "h": 380, "dashed": true, "source_ref": "illustrative_example"}
+  ],
+  "entities": [
+    {"id": "h2o2", "label": "H2O2", "subtitle": "ROS stimulus", "kind": "metabolite", "shape": "ellipse", "cx": 124, "cy": 220, "w": 116, "h": 54, "source_ref": "illustrative_example"},
+    {"id": "atm", "label": "ATM", "subtitle": "Kinase activation", "kind": "protein", "shape": "rounded_rect", "cx": 395, "cy": 180, "w": 146, "h": 56, "source_ref": "illustrative_example"},
+    {"id": "mdm2", "label": "MDM2", "subtitle": "E3 ubiquitin ligase", "kind": "protein", "shape": "rounded_rect", "cx": 395, "cy": 330, "w": 146, "h": 56, "source_ref": "illustrative_example"},
+    {"id": "tp53", "label": "TP53", "subtitle": "Ser15-P stabilized", "kind": "protein", "shape": "rounded_rect", "cx": 690, "cy": 220, "w": 150, "h": 58, "source_ref": "illustrative_example"},
+    {"id": "cdkn1a", "label": "CDKN1A", "subtitle": "p21 transcription", "kind": "gene", "italic": true, "shape": "pill", "cx": 865, "cy": 340, "w": 146, "h": 54, "source_ref": "illustrative_example"}
+  ],
+  "interactions": [
+    {"from": "h2o2", "to": "atm", "kind": "transport", "label": "Diffusion", "source_ref": "illustrative_example"},
+    {"from": "atm", "to": "tp53", "kind": "activation", "label": "Phosphorylation", "source_ref": "illustrative_example"},
+    {"from": "atm", "to": "mdm2", "kind": "inhibition", "label": "Blocks", "source_ref": "illustrative_example"},
+    {"from": "mdm2", "to": "tp53", "kind": "inhibition", "label": "Degradation", "curve": 0.2, "source_ref": "illustrative_example"},
+    {"from": "tp53", "to": "cdkn1a", "kind": "activation", "label": "Induces", "source_ref": "illustrative_example"}
+  ],
+  "show_legend": true
+}
